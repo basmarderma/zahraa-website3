@@ -1,0 +1,25 @@
+.one{
+    color: black;
+
+font-size: 20px;
+}
+
+.two{
+    font-size: 20px;
+}
+
+.three{
+    font-size: 20px;
+}
+
+
+body{
+    background-color: rgb(124, 196, 214);
+}
+
+.three span{
+    color: rgb(25, 25, 150);
+}
+a{
+   color: blue;
+}
